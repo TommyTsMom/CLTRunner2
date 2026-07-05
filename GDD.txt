@@ -1,0 +1,29 @@
+Quantas telas tem no jogo?
+5
+
+Que elementos compoe essas telas?
+
+Tela de titulo:
+A tela de titulo onde tem o menu
+
+Quadrinhos:
+A historia do jogo em quadrinhos
+
+Jogo:
+O jogo em si
+
+Fluxo
+Tela de titulo - > Quadrinhos - > Jogo - > Menu
+
+Objetivo:
+Andar pela rua desviando das clts e pegando comida
+
+Quais regras:
+Se encostar numa clt, voce perde uma vida
+Se pegar uma comida, voce ganha pontos de comida
+Se pegar 50 comidas, voce ganha uma vida
+Se perder todas as vidas, é gameover e volta pro titulo
+
+Gameplay:
+Voce foge da sua mãe porque ela quer que voce trabalhe, voce corre na rua e aparece clts e comida, caso o jogador pega a comida, ele ganha pontos de comida (se pegar 50 ele ganha uma vida) e se encostar nas clts, voce perde uma vida (perdendo todas as vidas dá gameover e voce volta pra tela de titulo)
+Apertando direita voce pula pra direita, e esquerda voce pula pra esquerda
