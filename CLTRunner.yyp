@@ -6,6 +6,9 @@
     {"id":{"name":"obj_player","path":"objects/obj_player/obj_player.yy",},"order":0,},
     {"id":{"name":"spr_player_strip8","path":"sprites/spr_player_strip8/spr_player_strip8.yy",},"order":1,},
     {"id":{"name":"spr_fundo","path":"sprites/spr_fundo/spr_fundo.yy",},"order":0,},
+    {"id":{"name":"obj_clt","path":"objects/obj_clt/obj_clt.yy",},"order":1,},
+    {"id":{"name":"spr_clt_strip8","path":"sprites/spr_clt_strip8/spr_clt_strip8.yy",},"order":2,},
+    {"id":{"name":"obj_creator","path":"objects/obj_creator/obj_creator.yy",},"order":2,},
     {"id":{"name":"rm_main","path":"rooms/rm_main/rm_main.yy",},"order":0,},
   ],
   "Options": [
